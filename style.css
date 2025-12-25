@@ -1,0 +1,387 @@
+/* ======================================================
+   EdTech College — Основные стили
+   Цветовая схема:
+   Синий: #1e88e5
+   Тёмно-синий: #0d1b2a
+   Серый: #b0b0b0
+   Тёмно-серый: #2b2b2b
+   ====================================================== */
+
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0d1b2a;
+  color: #e5e5e5;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* ================= VARIABLES ================= */
+:root {
+  --blue: #1e88e5;
+  --dark-blue: #0d1b2a;
+  --gray: #b0b0b0;
+  --dark-gray: #2b2b2b;
+  --white: #ffffff;
+  --transition: 0.3s ease;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ================= HEADER ================= */
+.header {
+  background-color: var(--dark-gray);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 70px;
+}
+
+.header__logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.logo__accent {
+  color: var(--blue);
+}
+
+.header__nav {
+  display: flex;
+}
+
+.nav__list {
+  display: flex;
+  gap: 20px;
+}
+
+.nav__link {
+  color: var(--gray);
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.nav__link:hover,
+.nav__link.active {
+  color: var(--white);
+}
+
+.header__burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.header__burger span {
+  width: 25px;
+  height: 3px;
+  background: var(--white);
+}
+
+/* ================= HERO ================= */
+.hero {
+  background: linear-gradient(135deg, #0d1b2a, #1e88e5);
+  padding: 100px 0;
+}
+
+.hero__content {
+  max-width: 700px;
+}
+
+.hero__title {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero__description {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: var(--gray);
+}
+
+.hero__buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  padding: 12px 28px;
+  font-size: 15px;
+  border-radius: 4px;
+  transition: var(--transition);
+}
+
+.btn--primary {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.btn--primary:hover {
+  background: #1565c0;
+}
+
+.btn--secondary {
+  background: transparent;
+  border: 1px solid var(--white);
+  color: var(--white);
+}
+
+.btn--secondary:hover {
+  background: var(--white);
+  color: var(--dark-blue);
+}
+
+.btn--outline {
+  border: 1px solid var(--blue);
+  color: var(--blue);
+}
+
+.btn--outline:hover {
+  background: var(--blue);
+  color: var(--white);
+}
+
+/* ================= SECTIONS ================= */
+section {
+  padding: 80px 0;
+}
+
+.section__title {
+  font-size: 32px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+/* ================= FEATURES ================= */
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.feature {
+  background: var(--dark-gray);
+  padding: 30px;
+  border-radius: 6px;
+  transition: var(--transition);
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+}
+
+.feature__title {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.feature__text {
+  font-size: 15px;
+  color: var(--gray);
+}
+
+/* ================= ABOUT SHORT ================= */
+.about-short__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-short__text p {
+  margin-bottom: 20px;
+}
+
+/* ================= STATS ================= */
+.stats {
+  background: var(--dark-gray);
+}
+
+.stats__container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.stat__number {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.stat__label {
+  color: var(--gray);
+}
+
+/* ================= NEWS ================= */
+.news__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.news__item {
+  background: var(--dark-gray);
+  padding: 25px;
+  border-radius: 6px;
+}
+
+.news__title {
+  margin-bottom: 15px;
+}
+
+.news__text {
+  color: var(--gray);
+}
+
+/* ================= CTA ================= */
+.cta {
+  background: linear-gradient(135deg, #1e88e5, #0d1b2a);
+  text-align: center;
+}
+
+.cta__title {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.cta__text {
+  margin-bottom: 30px;
+  color: var(--gray);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #111;
+  padding-top: 60px;
+}
+
+.footer__container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.footer__col h4 {
+  margin-bottom: 20px;
+}
+
+.footer__col p,
+.footer__col a {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.footer__col a:hover {
+  color: var(--white);
+}
+
+.footer__bottom {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #222;
+  margin-top: 40px;
+}
+
+/* ================= FORMS ================= */
+.form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form input {
+  padding: 12px;
+  border-radius: 4px;
+  border: none;
+}
+
+.form button {
+  background: var(--blue);
+  color: var(--white);
+  padding: 12px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .features__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .news__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats__container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .header__nav {
+    display: none;
+  }
+
+  .header__burger {
+    display: flex;
+  }
+
+  .about-short__container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__title {
+    font-size: 28px;
+  }
+
+  .section__title {
+    font-size: 24px;
+  }
+}
